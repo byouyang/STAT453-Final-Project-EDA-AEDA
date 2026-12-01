@@ -1,0 +1,37 @@
+{
+  "files_sha256": {
+    "sst2_train_10000.txt": "e13859d8925c5a71cd32ca71d0f4b63175e5d21a9d1076fe92fb347afcea71c5",
+    "sst2_train_10000_repeated_6x.txt": "6d87e70f7db97b0fa4508ce322eaa990a876442909e58a567399736a960520dc",
+    "eda_sst2_train_10000.txt": "35677a486715d23be930c04497e4011b137ed50dfd4521a35c1134f06c231061",
+    "aeda_sst2_train_10000.txt": "44e676b11b7cff5ece0682935af604d8bf82477fbe5dee9235ffb4a38980355d",
+    "eda_aeda_sst2_train_10000.txt": "f5db857001453e84364757aac09ab6b36fea614ac557273442b15d46d80ac759"
+  },
+  "code_sha256": {
+    "train_grid.py": "813f15c71db63aeff77f26c13ccd6d4847a0fe89c1f8882ab6fc04a959052b58",
+    "experiment_data.py": "337bb295ab675196839fc2b1be6b4a6ffe6e18f90ba7ff57075f0588892ce956",
+    "model.py": "225177b88264f318d7448d1ab2c286acccc73e47400fbb29a14cf55ef5819ac4",
+    "train.py": "09fb67c766c5631183d3c5b7b5d473a9721f7a1076e543a9dbe53fea07c402ca",
+    "evaluate.py": "6571d31ad7230b0648dfab6411852643730803ce3103b7010e7e26c909ac5a0e",
+    "config.py": "716c9184503eac37b649251867ff7db3380f1a7443fc6ea07f08d44986368d23",
+    "dataset.py": "c95b06db8da248eb758cd9900ea0df251cda3a970b3bef6214085ab00f580446",
+    "embeddings.py": "2633a3cbf51b9158759cfc792c423fd562f4818315be19af8a6001accaf70e96",
+    "text_utils.py": "c6779ac1504960dfa4dca7e6ec5da3ea596d74b3d91e5b0b960878351180a127"
+  },
+  "glove_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+  "torch": "2.15.0+cpu",
+  "device": "cpu",
+  "training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "split_seed": 2026,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "max_epochs": 30,
+  "patience": 3,
+  "max_sequence_length": 50
+}
