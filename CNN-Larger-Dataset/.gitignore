@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/embeddings/
+results/.training.lock
+results/runs/*.pt
+results/runs/*.tmp

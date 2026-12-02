@@ -1,0 +1,36 @@
+{
+  "size": "half",
+  "condition": "eda_aeda",
+  "seed": 45,
+  "train_samples": 22500,
+  "validation_samples": 1000,
+  "test_samples": 250,
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 0.3751113718986511,
+      "validation_loss": 0.4240892708301544
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 0.16475781996779973,
+      "validation_loss": 0.478784455537796
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": 0.08224139701525371,
+      "validation_loss": 0.5872781314849853
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": 0.04418431551588906,
+      "validation_loss": 0.6621112470626831
+    }
+  ],
+  "best_epoch": 1,
+  "best_validation_loss": 0.4240892708301544,
+  "epochs_completed": 4,
+  "training_time_seconds": 5.697157900000008,
+  "test_loss": 0.34104728746414187,
+  "test_accuracy": 0.856
+}
